@@ -28,7 +28,7 @@ export const mockStudent: StudentProfile = {
   mentor: "Dr. Sandeep Sharma (Block 34, Cabin 408)",
   mentorEmail: "sandeep.sharma@lpu.co.in",
   uid: "lpu_sso_12604821_auth",
-  avatarUrl: "/avatar.jpg"
+  avatarUrl: "./avatar.jpg"
 };
 
 export const mockPlatforms: UnifiedPlatform[] = [
